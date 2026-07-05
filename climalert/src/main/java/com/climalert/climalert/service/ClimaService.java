@@ -9,7 +9,7 @@ import tools.jackson.databind.JsonNode;
 
 import java.time.LocalDateTime;
 
-
+@Service
 public class ClimaService {
 
     @Value("${weather.api.url}")
